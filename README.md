@@ -1,56 +1,85 @@
-# Hi, I'm < SOUNDOUS > 👋
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:7C3AED&height=230&section=header&text=SOUNDOUS&fontSize=64&fontColor=C6FF3D&fontAlignY=38&desc=Front-End%20Developer&descSize=22&descAlignY=60" alt="Soundous, Front-End Developer" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=C6FF3D&center=true&vCenter=true&width=600&lines=I+build+modern+web+interfaces;I+fix+bugs+%26+responsive+issues;Learning+in+public+%F0%9F%9A%80" alt="I build modern web interfaces, fix bugs and learn in public" />
+
+<br/>
+
+[![X](https://img.shields.io/badge/FOLLOW_ON_X-0D1117?style=for-the-badge&logo=x&logoColor=C6FF3D)](https://x.com/fixingWEB)
+
+[![Feedback](https://img.shields.io/badge/linkedin-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+
+</div>
 
 ---
 
-### Front-End Developer 🎇
+## ⚡ About Me
 
-I'm a passionate front-end developer who loves creating **modern, responsive, and user-friendly web applications** 🐦‍🔥
+I'm a front-end developer who loves creating **modern, responsive and user-friendly** web applications 🐦‍🔥
 
-## 💻 Tech Stack
-
-### 🎨 Front-End
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge\&logo=css3\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge\&logo=javascript\&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge\&logo=bootstrap\&logoColor=white)
-
-### 🛠️ Tools & Workflow
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge\&logo=github\&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)
-
-### 📊 Data & Programming
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge\&logo=mysql\&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge\&logo=numpy\&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/matplotlib-%23127B9E.svg?style=for-the-badge\&logo=matplotlib\&logoColor=white)
-![Streamlit](https://img.shields.io/badge/streamlit-%23FF4B4B.svg?style=for-the-badge\&logo=streamlit\&logoColor=white)
+```js
+const soundous = {
+  role: "Front-End Developer",
+  focus: ["Responsive Design", "Bug Fixing", "Clean UI"],
+  learning: "React",
+  sharing: ["Projects", "Study Methods", "AI Experiments"],
+};
+```
 
 ---
 
-### 💬 Your Opinion About My Projects
+## 🎨 Front-End
 
-[Share your opinion](https://forms.gle/MHST6q8mviHoMeEs9)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap&theme=dark" alt="HTML5, CSS3, JavaScript, React, Tailwind CSS, Bootstrap" />
+
+</div>
+
+## 🛠️ Tools & Workflow
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, Visual Studio Code" />
+
+<br/><br/>
+
+![Jupyter](https://img.shields.io/badge/Jupyter-0D1117?style=for-the-badge&logo=jupyter&logoColor=C6FF3D)
+
+</div>
+
+## 📊 Data & Programming
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,mysql&theme=dark" alt="Python, MySQL" />
+
+<br/><br/>
+
+![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=C6FF3D)
+![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=C6FF3D)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0D1117?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-0D1117?style=for-the-badge&logo=streamlit&logoColor=C6FF3D)
+
+</div>
 
 ---
 
-## 📫 Contact
+<div align="center">
 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail\&logoColor=white)](sondosch640@gmail.com)
 
----
+[![googleform](https://img.shields.io/badge/SHARE_YOUR_OPINION-C6FF3D?style=for-the-badge&logo=googleforms&logoColor=0D1117)](https://forms.gle/MHST6q8mviHoMeEs9)
 
-![Visitors](https://komarev.com/ghpvc/?username=Sondosprg\&color=green\&style=for-the-badge)
+![Email](https://img.shields.io/badge/sondosch640@gmail.com-C6FF3D?style=for-the-badge&logo=gmail&logoColor=0D1117)
 
----
+![Visitors](https://komarev.com/ghpvc/?username=Sondosprg&label=VISITORS&color=7C3AED&style=for-the-badge)
 
+
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:0D1117&height=120&section=footer" alt="" />
+
+</div>
 
 
 
