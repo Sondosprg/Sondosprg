@@ -71,7 +71,7 @@ const soundous = {
 
 [![googleform](https://img.shields.io/badge/SHARE_YOUR_OPINION-C6FF3D?style=for-the-badge&logo=googleforms&logoColor=0D1117)](https://forms.gle/MHST6q8mviHoMeEs9)
 
-![Email](https://img.shields.io/badge/sondosch640@gmail.com-C6FF3D?style=for-the-badge&logo=gmail&logoColor=0D1117)
+![Email](https://img.shields.io/badge/-C6FF3D?style=for-the-badge&logo=gmail&logoColor=0D1117)
 
 ![Visitors](https://komarev.com/ghpvc/?username=Sondosprg&label=VISITORS&color=7C3AED&style=for-the-badge)
 
